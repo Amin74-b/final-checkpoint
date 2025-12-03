@@ -1,0 +1,17 @@
+Hello [Instructor Name],
+
+I am submitting the draft repository for the Lab Phase of our project.
+
+Project title: [REPLACE_WITH_PROJECT_NAME]
+Team: [Your Name] (and [Partner Name] / Working alone)
+Topic: [REPLACE_WITH_TOPIC]
+
+Repository (draft): https://github.com/<your-username>/<repo-name>
+
+This is a lab-phase draft to confirm project selection and request guidance for the next steps.
+
+Please let me know if the topic is acceptable or if any changes are required.
+
+Thank you,
+[Your Name]
+[Your Student ID]
